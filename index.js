@@ -38,6 +38,7 @@ function mergeSort(array){
 
 
     let result = [];
+
     while (left.length && right.length){
         if (left[0] <= right[0]){
             result.push(left.shift())
@@ -48,5 +49,5 @@ function mergeSort(array){
     return result.concat(left, right)
 
 }
-console.log(mergeSort([5, 3, 8, 1])); // [1, 3, 5, 8]
-console.log(mergeSort([10, 2, 7, 4, 6])); // [2, 4, 6, 7, 10]
+console.log(mergeSort([5, 3, 8, 1]));
+console.log(mergeSort([0, 1, 1, 2, 3, 5, 8, 13])); 
